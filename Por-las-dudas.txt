@@ -1,0 +1,11 @@
+Anotaciones del Trabajo:
+Esto es re inncecesario pero dejalo aca xdxdxdxd.
+
+El trabajo lo doy por terminado en la fecha 14/7/2026 a las 10:43 P.M. [Actualizado nuevamente en mi casa el 17/7 a las 5:47 P.M., primera act.]
+
+Primer párrafo(14/7):
+La mayoría de cosas que tenia que hacer en la página ya las sabía, si no es por considerar de que sin ayudas pude hacer un 60%+ de las cosas que solicitaba la tarea, el problema llega cuando tengo que organizar las cosas, porque me olvido de poner el "display: flex;" y "flex direction: column;" que por lo que ví me ayudó a organizar mejor la posición de las cosas(literal lo aprendí recién) y me estaba generando alto problema porque le ponía margen a la imagen y esta se me iba más para la derecha, el botón se colaba en el renglón del link, todo un desastre! Pero bueno, todos los días se aprende algo ._.
+Al botón le hice Copy-Paste de cómo estaba pero creo que ya entendí más o menos como funciona el botón. Pero bueno xd.
+
+Nuevo(17/7/2026):
+Ahora, en esta fecha del 17/7 le agregué algunos textos e imágenes, además del botón siguiente y anterior, que les puse la funcion de avanzar en textos e imagenes; al tocar "sig.", la página avanza a la siguiente imagén y de paso cambia el párrafo que está por debajo por otro. Hasta ahora no puse muchas cosas creativas, y podría cambiar más cosas, pero luego me tomo el tiempo de avanzar más en aquellos aspectos. Voy a actualizar el repositorio de GitHub en referencia a este trabajo, por las dudas de que un día me descuide y borre el archivo, lo pueda recuperar, es como la copia de seguridad xd.
