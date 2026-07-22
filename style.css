@@ -10,9 +10,9 @@ body {
 
 #title {
     font-style: bold;
-    font-size: 60px;
+    font-size: 65px;
     font-family: Arial;
-    margin-inline: 5%;
+    margin-inline: 2%;
 }
 
 #img1 {
@@ -37,7 +37,7 @@ body {
 
 #link-wiki {
     font-family: Arial;
-    font-size: 19px;
+    font-size: 20px;
     margin-inline: 30%;
     padding-bottom: 5px;
     padding-top: 5px;
@@ -45,24 +45,25 @@ body {
 
 .btns input{
     margin-top: 20px;
-    margin-right: 10px;
+    margin-right: 20px;
     padding: 10px 20px;
-    font-size: 16px;
-    background-color: #2b2b2b;
+    font-size: 35px;
+    font-style: bold;
+    background-color: #31331d;
     color: white;
     border: none;
-    border-radius: 10px;
+    border-radius: 15px;
     cursor: pointer;
     margin-bottom: 20px;
-    transition-duration: 350ms;
+    transition-duration: 200ms;
 }
 
 .btns input:hover {
-    background-color: #000000;
+    background-color: #0f0f06;
 }
 
 #creador {
-    margin-top: 15px;
+    margin-top: 25px;
     font-size: 15px;
     font-style: italic;
     margin-inline: 30%;
